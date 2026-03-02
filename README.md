@@ -20,7 +20,7 @@ Defining SLOs is often cited as the "hardest part of SRE." Organizations face se
 * **Inconsistent SLO Quality:** Without a standardized approach, SLO quality varies significantly across teams, leading to inconsistent reliability levels throughout the organization.
 * **Difficulty in Measuring SLO Compliance:** Without a standardized approach, it is difficult to measure and track SLO compliance across the organization.
 * **Difficulty in Aligning SLOs with Business Objectives:** Without a standardized approach, it is difficult to align SLOs with business objectives.
-* **More Details in this article:** [text](https://dev.to/squadcast/the-future-of-slos-in-devops-navigating-common-pitfalls-in-slo-management-1fi0)
+* **More Details in this article:** - [The Future of SLOs in DevOps: Navigating Common Pitfalls in SLO Management](https://dev.to/squadcast/the-future-of-slos-in-devops-navigating-common-pitfalls-in-slo-management-1fi0)
 
 ## 🚀 Why This Must Be Solved
 Without automated, data-driven SLO recommendations, organizations suffer from:
