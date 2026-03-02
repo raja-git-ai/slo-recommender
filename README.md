@@ -5,6 +5,21 @@ An AI-driven system to recommend Service Level Objectives (SLOs) based on micros
 ## 🎯 Purpose
 The **SLO Recommender Agent** automates the complex task of defining reliability targets for modern microservices. It transforms passive monitoring into active reliability management by synthesizing structural dependencies, performance trends, and human operational knowledge into actionable, context-aware recommendations.
 
+## ⚠️ The Challenge: Why SLOs are Hard for Organizations
+Defining SLOs is often cited as the "hardest part of SRE." Organizations face several critical bottlenecks:
+*   **The "SLO Paradox":** Teams often set SLOs based on what they *wish* to achieve rather than what their infrastructure *actually* supports, leading to constant alert fatigue or ignored targets.
+*   **Cognitive Overload:** Assessing the reliability of a single service requires correlating data across:
+    *   **Topology:** Who calls me? Who do I call? (Blast Radius)
+    *   **Metrics:** What is my P99 latency during peak hours?
+    *   **Runbooks:** What are the known failure modes and recovery procedures?
+*   **Drift at Scale:** In a microservice environment with hundreds of daily deployments, static SLOs become obsolete almost immediately as service dependencies and traffic patterns shift.
+
+## 🚀 Why This Must Be Solved
+Without automated, data-driven SLO recommendations, organizations suffer from:
+1.  **Fragmented Reliability:** Inconsistent targets across teams lead to "cascading failures" where a low-tier service breaks a high-tier caller.
+2.  **Burnout:** Engineers spend hours in manual "context-gathering" meetings instead of building resilient features.
+3.  **Customer Trust Erosion:** Unrealistic SLOs lead to missed customer expectations and lost revenue.
+
 ## 💼 Business Use Case
 *   **Reduced Operational Toil:** Eliminates the manual effort required to gather metrics and documentation for SLO definition.
 *   **Data-Driven Reliability:** Prevents "Heroic SLOs" (arbitrary targets) by grounding recommendations in actual historical performance and physical infrastructure constraints.
